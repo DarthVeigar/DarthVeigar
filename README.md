@@ -59,7 +59,7 @@ The tooling behind the current version:
 
 ### 🧑‍🏫 Teaching
 
-I've taught the Programming in Python course at FHNW and supported the Natural Language Processing course there. I also created and ran the hands-on [Cleantech RAG](https://github.com/DarthVeigar/Cleantech-RAG) workshop at [SwissText](https://www.swisstext.org/) and [SDS](https://sds2024.ch/). At the I4DS journal club, I've led sessions on Segment Anything, decision models, graph neural networks, and efficient ML such as quantization and pruning.
+I've taught the [Programming in Python course](https://aihpc.pages.fhnw.ch/courses/pip/page/) at FHNW and supported the Natural Language Processing course there. I also created and ran the hands-on [Cleantech RAG](https://github.com/DarthVeigar/Cleantech-RAG) workshop at [SwissText](https://www.swisstext.org/) and [SDS](https://sds2024.ch/). At the I4DS journal club, I've led sessions on Segment Anything, decision models, graph neural networks, and efficient ML such as quantization and pruning.
 
 <p align="center"><img src="./assets/separator.png" alt="" width="100%"/></p>
 
