@@ -41,10 +41,10 @@ My [digital garden](https://georgerowlands.ch/notes) holds hundreds of interlink
 
 It has been rebuilt a few times:
 
-- **2021 · [MkDocs](https://www.mkdocs.org/):** notes written in [Obsidian](https://obsidian.md/) and published with the Material theme.
-- **2022 · [Docusaurus](https://docusaurus.io/):** the notes moved into my personal website. Jupyter notebooks were converted into pages automatically, and I started drawing diagrams with PlantUML.
-- **2023 · [Nextra](https://nextra.site/):** markdown with JSX components, custom callouts, and "the hound", my own notebook converter that barked whenever it converted a changed notebook.
-- **2026 · [LLM wiki](https://github.com/DarthVeigar/llm-wiki):** a complete rebuild around Andrej Karpathy's [LLM wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) pattern, tended by me and an AI gardener. The notes are back in an Obsidian vault of plain markdown, so the garden has come full circle.
+- **2021 · [MkDocs](https://www.mkdocs.org/)** ([source](https://github.com/DarthVeigar/digital-garden-mkdocs)): notes written in [Obsidian](https://obsidian.md/) and published with the Material theme.
+- **2022 · [Docusaurus](https://docusaurus.io/)** ([source](https://github.com/DarthVeigar/digital-garden-docusaurus)): the notes moved into my personal website. Jupyter notebooks were converted into pages automatically, and I started drawing diagrams with PlantUML.
+- **2023 · [Nextra](https://nextra.site/)** ([source](https://github.com/DarthVeigar/digital-garden-nextra)): markdown with JSX components, custom callouts, and "the hound", my own notebook converter that barked whenever it converted a changed notebook.
+- **2026 · LLM wiki** ([source](https://github.com/DarthVeigar/georgerowlands.ch)): a complete rebuild around Andrej Karpathy's [LLM wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) pattern, tended by me and an AI gardener. The notes are back in an Obsidian vault of plain markdown, so the garden has come full circle.
 
 The tooling behind the current version:
 
