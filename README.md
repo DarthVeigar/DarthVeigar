@@ -6,15 +6,17 @@ I'm interested in all of **machine learning**. That includes the basics like lin
 
 I also love **algorithms**, especially dynamic programming, greedy algorithms, graph algorithms, and linear and integer programming. At heart, I'm still a **software engineer** who cares about clean, simple code and good tooling.
 
-<a href="https://www.georgerowlands.ch">
-  <img src="https://img.shields.io/badge/My_Website-7f39fb?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/georgerowlands/">
-  <img src="https://img.shields.io/badge/linkedin-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://scholar.google.com/citations?user=_NDsCqkAAAAJ&hl=en">
-  <img src="https://img.shields.io/badge/Google_Scholar-4285F4.svg?style=for-the-badge&logo=googlescholar&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://www.georgerowlands.ch">
+    <img src="https://img.shields.io/badge/My_Website-8b5cf6?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCI%2BIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMTI4KSBzY2FsZSgwLjEsLTAuMSkiPiA8cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNNzA3IDEyMTQgYy0xODcgLTQ1IC00NjMgLTI1NSAtNTI5IC00MDEgLTY5IC0xNTQgMTQzIC0xNjMgMzk1IC0xNyA0NCAyNSA4MSA0MyA4MyA0MSA2IC01IC01NCAtNDEgLTE0MSAtODUgLTEzNCAtNjcgLTM0NCAtMjIzIC00MDAgLTI5NiAtMTUgLTE5IC0yOSAtNTMgLTMyIC03NCAtNSAtMzggLTQgLTQwIDMyIC01MiAxMzMgLTQ0IDI5OCA3MSA0ODMgMzM3IDExMCAxNTcgMTEyIDE1OCAyODIgMTU4IDEwNiAwIDExOSAtMiAxNjggLTI4IDUxIC0yNyA4NiAtNjcgOTggLTExNSAxOSAtNzIgLTQ2IC0xNjEgLTE1OSAtMjE3IC04MSAtNDAgLTIyMSAtNzggLTI2OCAtNzMgbC0zMSAzIDUzIDgwIGMyOCA0NCA3NiAxMTEgMTA1IDE0OSAzMCAzNyA1NCA3NCA1NCA4MiAwIDUzIC05MyAtNDUgLTIwMiAtMjEzIGwtNzMgLTExMiAtNDEgLTEgYy0yNSAwIC00NyAtNiAtNTQgLTE1IC0xMSAtMTMgLTkgLTIwIDEzIC00MyAxNSAtMTYgMjcgLTMyIDI3IC0zNiAwIC01IC0yMSAtNTEgLTQ3IC0xMDIgLTI2IC01MSAtNDUgLTk2IC00MSAtOTkgMTcgLTE4IDQ5IDEzIDkyIDkwIDI2IDQ3IDQ5IDg1IDUxIDg1IDIgMCA2MSAtMzEgMTMyIC02OSAxNTAgLTgxIDE3NiAtOTEgMTcxIC02NSAtMiAxMSAtNTMgNDUgLTEzMyA4OCAtMTY5IDkyIC0xNTYgODIgLTE0MyAxMTEgOCAxNyAyMiAyNiA0NyAzMCAyMjcgMzYgMzQyIDc4IDQyNyAxNTcgNTIgNDggNzQgOTAgNzQgMTQyIDAgMTQ1IC0xOTggMjU0IC0zOTQgMjE3IC0zMyAtNiAtNjEgLTkgLTYzIC04IC0yIDIgMTMgMjUgMzIgNTAgMTkgMjUgMzUgNDggMzUgNTEgMCAyMSAtNTcgLTMgLTEyOCAtNTQgLTE5MyAtMTM4IC00MDYgLTIyMiAtNDUwIC0xNzggLTM4IDM4IDcgMTE3IDEzNSAyMzggMTM0IDEyNyAzMTMgMjIyIDQyMyAyMjQgNDkgMSA1NSAtMSA1OCAtMjAgMiAtMTIgLTkgLTM1IC0yNCAtNTMgLTE4IC0yMiAtMjQgLTM1IC0xNiAtNDMgMjMgLTIzIDkyIDQ3IDkyIDk1IDAgNTUgLTczIDcwIC0xOTMgNDF6IG0tMTU2IC01MzYgYy0xNDcgLTIxMyAtMjcyIC0zMjAgLTM3NSAtMzIyIC0zNCAtMSAtNDEgMiAtNDQgMTkgLTcgNTMgMTQxIDE4NyAzNDAgMzA4IDYxIDM3IDExNSA2NyAxMjAgNjcgNSAwIC0xMyAtMzMgLTQxIC03MnoiLz4gPC9nPiA8L3N2Zz4%3D&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/georgerowlands/">
+    <img src="https://img.shields.io/badge/linkedin-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://scholar.google.com/citations?user=_NDsCqkAAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4.svg?style=for-the-badge&logo=googlescholar&logoColor=white"/>
+  </a>
+</p>
 
 <p align="center">
   <img src="assets/scatter-plot.gif" alt="Animated ASCII scatter plot: points land one by one, then a trend line is drawn through them">
