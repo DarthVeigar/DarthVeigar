@@ -17,7 +17,7 @@ I also love **algorithms**, especially dynamic programming, greedy algorithms, g
 </a>
 
 <p align="center">
-  <img src="assets/starry-ridge.png" alt="Starry Ridge: a violet, star-filled sky over a dark mountain ridge, in ASCII art" width="720">
+  <img src="assets/scatter-plot.gif" alt="Animated ASCII scatter plot: points land one by one, then a trend line is drawn through them">
 </p>
 
 ### 🔬 Projects
@@ -74,3 +74,7 @@ I run my own infrastructure. At home, a TrueNAS server runs Jellyfin for films a
 **Systems for ML:** distributed training (DP/TP/PP), Megatron-LM, FP8, Triton, vLLM, SLURM<br/>
 **Web & software:** SvelteKit, React, Next.js, Node.js, Bun, Tailwind CSS, Spring, Django, uv, TDD, Scrum<br/>
 **Infrastructure:** Docker, Linux, TrueNAS, Portainer, Hetzner Cloud, Git, CI/CD
+
+<p align="center">
+  <img src="assets/page-404.gif" alt="Animated ASCII 404 page: a lost satellite drifting through the stars" width="720">
+</p>
